@@ -60,3 +60,7 @@ SQLite via Prisma. Two models: `User` (email + hashed password) and `Project` (n
 ### Path aliases
 
 `@/*` maps to `src/*` (configured in `tsconfig.json`).
+
+## Code style
+
+Use comments sparingly. Only comment complex code.
